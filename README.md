@@ -1,2 +1,2 @@
 # mcntrain
-traincaptain
+MCN 기차장 시스템
